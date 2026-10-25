@@ -18,7 +18,7 @@
 | [[Content-Format]] | 班史文章 / 歌曲的文件格式与字段说明 |
 | [[Deployment]] | 构建配置、环境变量总表 |
 | [[CMS-Bot]] | 投稿机器人的创建、安装与配置 |
-| [[Message-Board]] | D1 数据库建表与绑定 |
+| [[Message-Board]] | D1 数据库创建与绑定 |
 | [[Turnstile]] | 投稿表单人机验证（可选） |
 
 ## 相关链接

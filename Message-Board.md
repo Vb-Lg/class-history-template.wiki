@@ -6,22 +6,7 @@
 
 Dashboard → Storage & Databases → **D1** → Create database（名字随意，如 `class-history-messages`）。
 
-## 2. 建表
-
-在 D1 控制台的 Console 里执行：
-
-```sql
-CREATE TABLE IF NOT EXISTS messages (
-    id         INTEGER PRIMARY KEY AUTOINCREMENT,
-    name       TEXT NOT NULL,
-    text       TEXT NOT NULL,
-    time       TEXT NOT NULL,
-    ip         TEXT,
-    created_at INTEGER NOT NULL
-);
-```
-
-## 3. 绑定到 Pages
+## 2. 绑定到 Pages
 
 Pages 项目 → Settings → Functions → **D1 database bindings**：
 
@@ -34,6 +19,8 @@ Pages 项目 → Settings → Functions → **D1 database bindings**：
 ## 行为说明
 
 - 同一 IP 两条留言间隔至少 20 秒；
+- 表结构无需手动创建：首次访问时自动建表，旧表缺失的列也会自动补齐（`ensureSchema`）；
+- 每条留言会记录 IP、User-Agent、国家/地区作审计，仅存库，列表接口不返回；
 - 名字最长 12 字，内容最长 120 字，未填名字显示「匿名同学」；
 - 列表按时间倒序返回最多 200 条，库内只保留最近 500 条（自动清理）。
 
