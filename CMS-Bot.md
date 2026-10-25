@@ -15,36 +15,22 @@ cms-bot 是本模板的**投稿机器人**——一个 GitHub App。访客在「
 > GitHub App 名字全局唯一，`cms-bot` 若被占用就换一个（如 `xx-class-cms-bot`）。
 > App 归创建它的账号/组织所有——建议在自己的账号（或组织）下创建，私钥不假人手。
 
-### 方式 A：手动创建（通用）
+### 创建步骤
 
 1. 打开 GitHub → 头像 → **Settings → Developer settings → GitHub Apps → New GitHub App**。
    （组织仓库也可以在组织 Settings → Developer settings 里建，让 App 归组织所有。）
-2. 按下表填写：
+2. 按下表填写，然后点页面底部 **Create GitHub App**：
 
 | 字段 | 填写 |
 | --- | --- |
 | GitHub App name | `cms-bot` |
 | Homepage URL | 你的仓库地址 |
-| Webhook → **Active** | **取消勾选**（本模板只用 REST API，不需要 webhook） |
+| Webhook → **Active** | **取消勾选**：本模板只用 REST API，不需要 webhook |
 | Repository permissions → **Contents** | **Read and write** |
 | Repository permissions → **Pull requests** | **Read and write** |
 | Where can this GitHub App be installed | **Any account**（= 公开，任何仓库都能安装） |
 
-3. 页面底部 **Create GitHub App**。
-
-### 方式 B：一键创建链接（manifest 流程）
-
-适合帮别人预填全部权限。生成一个一次性 code（1 小时有效），对方打开链接点一下 Create 即可：
-
-```bash
-source ~/proxy.sh   # 如需代理
-curl -sX POST https://api.github.com/user/apps/from-manifest \
-  -H "Authorization: Bearer $(gh auth token)" \
-  -H "Accept: application/vnd.github+json" \
-  -d '{"name":"cms-bot","url":"https://github.com/Vb-Lg/class-history-template","public":true,"default_permissions":{"contents":"write","pull_requests":"write"}}'
-# 返回 {"code":"xxxx"} → 创建链接：
-# https://github.com/app/apps-from-manifest/xxxx
-```
+其余权限保持默认（No access）即可。
 
 ## 二、拿到三样凭据
 
@@ -66,7 +52,7 @@ Pages 项目 → Settings → Variables and Secrets（Production 与 Preview 都
 | `GITHUB_OWNER` | 仓库所有者（用户名或组织名） |
 | `GITHUB_REPO` | 仓库名 |
 
-可选覆盖项见 [[Deployment\|部署]] 的环境变量总表。
+可选覆盖项见 [部署](/Vb-Lg/class-history-template/wiki/Deployment) 的环境变量总表。
 
 ## 四、验证
 

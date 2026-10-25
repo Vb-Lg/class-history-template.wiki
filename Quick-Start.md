@@ -28,4 +28,4 @@ npm run dev        # http://localhost:4321
 - `src/songs/20250101-example.json` —— 示例歌曲
 - `public/pages/static/cover-placeholder.svg` —— 占位封面（可保留备用）
 
-正式写内容请看 [[Content-Format|内容格式]]。
+正式写内容请看 [内容格式](/Vb-Lg/class-history-template/wiki/Content-Format)。
