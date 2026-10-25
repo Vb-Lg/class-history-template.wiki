@@ -17,8 +17,8 @@ Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git
 
 `functions/` 目录会被自动部署为 Pages Functions，无需额外配置：
 
-- `POST /api/submit` —— 投稿 → GitHub PR（需配置 [cms-bot](https://github.com/Vb-Lg/class-history-template/wiki/CMS-Bot)）
-- `GET/POST /api/messages` —— 留言墙（需绑定 D1，见 [留言墙](https://github.com/Vb-Lg/class-history-template/wiki/Message-Board)）
+- `POST /api/submit` —— 投稿 → GitHub PR（需配置 [[CMS-Bot]]）
+- `GET/POST /api/messages` —— 留言墙（需绑定 D1，见 [[Message-Board]]）
 
 ## 4. 环境变量总表
 
@@ -37,7 +37,7 @@ Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git
 | `MEDIA_DIR`              |      | 上传文件目录，默认 `public/pages/static`           |
 | `MEDIA_URL_PREFIX`       |      | 上传文件 URL 前缀，默认 `/pages/static`            |
 | `SONGS_DIR`              |      | 歌曲目录，默认 `src/songs`                         |
-| `TURNSTILE_SECRET_KEY`   |      | Turnstile 私钥，见 [Turnstile](https://github.com/Vb-Lg/class-history-template/wiki/Turnstile)        |
+| `TURNSTILE_SECRET_KEY`   |      | Turnstile 私钥，见 [[Turnstile]]        |
 | `PUBLIC_TURNSTILE_SITE_KEY` |   | Turnstile 站点 key（**构建时**变量，需加入构建环境） |
 
 不配置 GitHub 相关变量时：站点正常浏览，仅投稿功能不可用。

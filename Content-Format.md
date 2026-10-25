@@ -51,4 +51,4 @@ cover: /pages/static/sports-day.png
 
 文章引用的图片、音视频放 `public/pages/static/`，正文以 `/pages/static/文件名` 引用。投稿表单上传的封面图也会由后端提交到该目录。
 
-以上三类内容也都可以不经过表单、直接改文件提交——投稿表单只是给同学用的便捷入口（见 [cms-bot 使用教程](https://github.com/Vb-Lg/class-history-template/wiki/CMS-Bot)）。
+以上三类内容也都可以不经过表单、直接改文件提交——投稿表单只是给同学用的便捷入口（见 [[CMS-Bot]]）。

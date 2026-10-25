@@ -52,7 +52,7 @@ Pages 项目 → Settings → Variables and Secrets（Production 与 Preview 都
 | `GITHUB_OWNER` | 仓库所有者（用户名或组织名） |
 | `GITHUB_REPO` | 仓库名 |
 
-可选覆盖项见 [部署](https://github.com/Vb-Lg/class-history-template/wiki/Deployment) 的环境变量总表。
+可选覆盖项见 [[Deployment]] 的环境变量总表。
 
 ## 四、验证
 
